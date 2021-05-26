@@ -1,0 +1,12 @@
+## 1.5 Establish Functions
+                           Table 5: Identified functions
+|Sl.No|Functions|
+|-----|---------|
+|1|Throwing the ball|
+|2|Throwing the ball is done clean and correctly|
+|3|Detect the level of throwing the ball|
+|4|Detect that the ball goes exactly in the hole present|
+|5|Hold the ball|
+|6|Indicate that the process has been completed to the user/player|
+### Problem definition version 1.3:
+Design a manual Shootout Arcade board game machine, which does'nt use any electrical source to build it, it should be portable and user-friendly. Machine must not exceed the volume above 27 cubic feet. Throwing the ball must be done in a proper way, the level of throwing the ball must be detected, holding the ball must be done properly. It is an indoor game, which can be played by the person who is above 3 years, it is a kids-friendly game, which includes of throwing a ball which is similar to a Table tennis ball, it is a type of game which can be made in a small budget as well as big budget if required by any mall or gaming centres, if in case of small budget to build this machine the budget should'nt exceed above Rs2000.
