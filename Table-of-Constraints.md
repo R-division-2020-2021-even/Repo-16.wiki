@@ -11,4 +11,4 @@
 |7|It must be made up of non-toxic material, must be light in weight and affordable|
 |8|Cost of the machine should be within Rs2000|
 ### Problem definition version 1.2:
-Design a manual Shootout Arcade board game machine, which does'nt use any electrical source to conduct it, it must be portable and user-friendly, the machine should not exceed the volume above 27 cubic feet, it should receive the ball per minute and one at a time, the machine should work for 3 hours continously, should be durable for taking 8 to 10 attempts each time, must be light in weight, must have non-toxic material used and should be affordable too, the budget of the machine must not exceed above Rs2000.
+Design a manual Shootout Arcade board game machine, which uses electrical source, it must be portable and user-friendly, the machine should not exceed the volume above 27 cubic feet, it should receive the ball per minute and one at a time, the machine should work for 3 hours continously, should be durable for taking 8 to 10 attempts each time, must be light in weight, must have non-toxic material used and should be affordable too, the budget of the machine must not exceed above Rs2000.
