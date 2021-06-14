@@ -18,11 +18,24 @@
 
 
 ## 1.7 Sub-systems 
-### 1.Display
+### 1.Displaying
 ### 2.User Input
 ### 3.Control Unit
 ### 4.Indication 
 ### 5.Sensor
+
+## 1.8 Morphological Chart
+                                              Table: Placing equipments to be used
+
+|Sub Functions| E1 | E2 | E3 | E4 |
+| Displaying| 
+
+
+
+
+
+
+
 
 
 ### Problem definition version 1.3:
