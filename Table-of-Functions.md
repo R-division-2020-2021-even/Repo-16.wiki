@@ -36,7 +36,7 @@
 |**Control Unit**| Launcher | Detector | Net |
 ||![launcher](https://user-images.githubusercontent.com/83981828/121951817-08f5de80-cd79-11eb-94a3-b4e74b080f93.jpg)|![ball detec](https://user-images.githubusercontent.com/83981828/121951797-04312a80-cd79-11eb-810f-1bc2f8ad1394.jpg)|![net](https://user-images.githubusercontent.com/83981828/121952841-650d3280-cd7a-11eb-9f7f-c0f3b1e9a233.jpg)|
 |**Indication**| Blinking-Led | Sound on Score | Score Display|
-||![led](https://user-images.githubusercontent.com/83981828/121954003-df8a8200-cd7b-11eb-8172-8a2ab0f21b55.jpg)|
+||![led](https://user-images.githubusercontent.com/83981828/121954003-df8a8200-cd7b-11eb-8172-8a2ab0f21b55.jpg)|![beep](https://user-images.githubusercontent.com/83981828/121954017-e31e0900-cd7b-11eb-8ced-8d2a2222a7c3.png)|
 
 
 
