@@ -18,11 +18,11 @@
 
 
 ## 1.7 Sub-systems 
-1.Display
-2.User Input
-3.Control Unit
-4.Indication 
-5.Sensor
+### 1.Display
+### 2.User Input
+### 3.Control Unit
+### 4.Indication 
+### 5.Sensor
 
 
 ### Problem definition version 1.3:
