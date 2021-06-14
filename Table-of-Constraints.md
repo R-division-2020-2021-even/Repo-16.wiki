@@ -3,7 +3,7 @@
 |Sl.No|Constraints|
 |-----|-----------|
 |1|Machine should be less weighed|
-|2|Dimensions 27 cubic feet|
+|2|Dimensions 45 cubic feet|
 |3|Machine should take atleast one ball per minute|
 |4|Machine should take one ball at a time|
 |5|Machine should work for atleast 3 hours continously|
