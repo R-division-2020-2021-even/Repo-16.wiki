@@ -28,9 +28,10 @@
                                               Table: Placing equipments to be used
 
 |Sub Functions| E1 | E2 | E3 | E4 |
-|-------------|----|----|----|----|
+|-------------|---------------------------------|-------------------------|----------------------------------|----------------------------------------|
 |**Displaying**| Display Board | Start/Stop Button | Timer|| 
-||
+|| ![1](https://user-images.githubusercontent.com/83981828/121947093-48b9c780-cd73-11eb-85bf-774be3727e6d.jpg)|![1](https://user-images.githubusercontent.com/83981828/121947093-48b9c780-cd73-11eb-85bf-774be3727e6d.jpg)|![1](https://user-images.githubusercontent.com/83981828/121947093-48b9c780-cd73-11eb-85bf-774be3727e6d.jpg)|
+
 
 
 
