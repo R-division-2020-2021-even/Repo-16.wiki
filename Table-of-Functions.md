@@ -29,8 +29,8 @@
 
 |Sub Functions| E1 | E2 | E3 | E4 |
 |-------------|----|----|----|----|
-|Displaying|
-
+|**Displaying**| Display Board | Start/Stop Button | Timer|| 
+||![Display-Board](https://user-images.githubusercontent.com/83981828/121944741-9ed93b80-cd70-11eb-96a8-6229b6ad6566.jpg)|
 
 
 
