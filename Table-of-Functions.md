@@ -30,13 +30,13 @@
 |Sub Functions| E1 | E2 | E3 | E4 |
 |-------------|---------------------------------|-------------------------|----------------------------------|----------------------------------------|
 |**Displaying**|Switch| Start/Stop Button | Timer|| 
-||![switch](https://user-images.githubusercontent.com/83981828/121954029-e7e2bd00-cd7b-11eb-8d87-0d5da8bca33e.jpg)|![start-stop-g](https://user-images.githubusercontent.com/83981828/121944796-b1537500-cd70-11eb-8d35-102c37d8bb20.jpg)|![timerrrrr](https://user-images.githubusercontent.com/83981828/121948783-4e181180-cd75-11eb-8957-d079b8f207e6.jpg)|
+||![switch](https://user-images.githubusercontent.com/83981828/121954029-e7e2bd00-cd7b-11eb-8d87-0d5da8bca33e.jpg)||![timerrrrr](https://user-images.githubusercontent.com/83981828/121948783-4e181180-cd75-11eb-8957-d079b8f207e6.jpg)|
 |**User Input(manual)**| Ball | Ball Holder ||| 
 ||![ball](https://user-images.githubusercontent.com/83981828/121950563-6d17a300-cd77-11eb-99ca-9e3b8de32ff8.jpg)|   ![holder](https://user-images.githubusercontent.com/83981828/121950574-70129380-cd77-11eb-8ef7-b08e0fb51ee2.jpg)|
 |**Control Unit**| Launcher | Detector | Net |
 ||![launcher](https://user-images.githubusercontent.com/83981828/121951817-08f5de80-cd79-11eb-94a3-b4e74b080f93.jpg)|![ball detec](https://user-images.githubusercontent.com/83981828/121951797-04312a80-cd79-11eb-810f-1bc2f8ad1394.jpg)|![net](https://user-images.githubusercontent.com/83981828/121952841-650d3280-cd7a-11eb-9f7f-c0f3b1e9a233.jpg)|
 |**Indication**| Blinking-Led | Sound on Score | Score Display|
-||![led](https://user-images.githubusercontent.com/83981828/121954003-df8a8200-cd7b-11eb-8172-8a2ab0f21b55.jpg)|![beep](https://user-images.githubusercontent.com/83981828/121954017-e31e0900-cd7b-11eb-8ced-8d2a2222a7c3.png)|
+||![led](https://user-images.githubusercontent.com/83981828/121954003-df8a8200-cd7b-11eb-8172-8a2ab0f21b55.jpg)|![beep](https://user-images.githubusercontent.com/83981828/121954017-e31e0900-cd7b-11eb-8ced-8d2a2222a7c3.png)|![db](https://user-images.githubusercontent.com/83981828/121954043-eaddad80-cd7b-11eb-9edf-e8034289eafb.jpg)|
 
 
 
