@@ -13,7 +13,8 @@
 |9|Indicate that the process has been completed to the user/player|
 
 ## 1.6 Functional tree
- It is based on the inputs on Functions. It may be simply called as a Morphological chart of the Function.
+   It is based on the inputs on Functions. It may be simply called as a Morphological chart of the Function.
+
 ![functional tree](https://user-images.githubusercontent.com/83981828/121938164-17d49500-cd69-11eb-9984-629dfb41b2d7.jpg)
 
 ### Problem definition version 1.3:
