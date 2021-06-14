@@ -30,7 +30,7 @@
 |Sub Functions| E1 | E2 | E3 | E4 |
 |-------------|---------------------------------|-------------------------|----------------------------------|----------------------------------------|
 |**Displaying**| Display Board | Start/Stop Button | Timer|| 
-|| ![1](https://user-images.githubusercontent.com/83981828/121947093-48b9c780-cd73-11eb-85bf-774be3727e6d.jpg)|![start-stop-g](https://user-images.githubusercontent.com/83981828/121944796-b1537500-cd70-11eb-8d35-102c37d8bb20.jpg)||
+|| |![start-stop-g](https://user-images.githubusercontent.com/83981828/121944796-b1537500-cd70-11eb-8d35-102c37d8bb20.jpg)|![timerrrrr](https://user-images.githubusercontent.com/83981828/121948783-4e181180-cd75-11eb-8957-d079b8f207e6.jpg)|
 
 
 
