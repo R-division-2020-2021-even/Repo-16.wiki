@@ -14,7 +14,7 @@
 
 ## 1.6 Functional tree
    It is based on the inputs on Functions.
-![functional tree](https://user-images.githubusercontent.com/83981828/121938164-17d49500-cd69-11eb-9984-629dfb41b2d7.jpg)
+![functional tree](https://user-images.githubusercontent.com/83981828/121938164-17d49500-cd69-11eb-9984-629dfb41b2d7.jpg)|
 
 
 ## 1.7 Sub-systems 
@@ -32,7 +32,7 @@
 |**Displaying**|| Start/Stop Button | Timer|| 
 |||![start-stop-g](https://user-images.githubusercontent.com/83981828/121944796-b1537500-cd70-11eb-8d35-102c37d8bb20.jpg)|![timerrrrr](https://user-images.githubusercontent.com/83981828/121948783-4e181180-cd75-11eb-8957-d079b8f207e6.jpg)|
 |**User Input(manual)**| Ball | Ball Holder ||| 
-||![ball](https://user-images.githubusercontent.com/83981828/121950563-6d17a300-cd77-11eb-99ca-9e3b8de32ff8.jpg)|
+||![ball](https://user-images.githubusercontent.com/83981828/121950563-6d17a300-cd77-11eb-99ca-9e3b8de32ff8.jpg)|   ![holder](https://user-images.githubusercontent.com/83981828/121950574-70129380-cd77-11eb-8ef7-b08e0fb51ee2.jpg)|
 
 
 
