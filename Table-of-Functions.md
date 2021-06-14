@@ -13,7 +13,8 @@
 |9|Indicate that the process has been completed to the user/player|
 
 ## 1.6 Functional tree
-
+ It is based on the inputs on Functions. It may be simply called as a Morphological chart of the Function.
+![functional tree](https://user-images.githubusercontent.com/83981828/121938164-17d49500-cd69-11eb-9984-629dfb41b2d7.jpg)
 
 ### Problem definition version 1.3:
 Design a manual Shootout Arcade board game machine, which uses electrical source, it should be portable and user-friendly. Machine must not exceed the volume above 27 cubic feet. Throwing the ball must be done in a proper way, the level of throwing the ball must be detected, holding the ball must be done properly. It is an indoor game, which can be played by the person who is above 3 years, it is a kids-friendly game, which includes of throwing a ball which is similar to a Table tennis ball, it is a type of game which can be made in a small budget as well as big budget if required by any mall or gaming centres, if in case of small budget to build this machine the budget should'nt exceed above Rs2000.
