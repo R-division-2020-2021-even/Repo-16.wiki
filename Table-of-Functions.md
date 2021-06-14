@@ -33,7 +33,7 @@
 |||![start-stop-g](https://user-images.githubusercontent.com/83981828/121944796-b1537500-cd70-11eb-8d35-102c37d8bb20.jpg)|![timerrrrr](https://user-images.githubusercontent.com/83981828/121948783-4e181180-cd75-11eb-8957-d079b8f207e6.jpg)|
 |**User Input(manual)**| Ball | Ball Holder ||| 
 ||![ball](https://user-images.githubusercontent.com/83981828/121950563-6d17a300-cd77-11eb-99ca-9e3b8de32ff8.jpg)|   ![holder](https://user-images.githubusercontent.com/83981828/121950574-70129380-cd77-11eb-8ef7-b08e0fb51ee2.jpg)|
-|**Comtrol Unit**| Launcher | Detector |
+|**Comtrol Unit**| Launcher | Detector | Net |
 ||![launcher](https://user-images.githubusercontent.com/83981828/121951817-08f5de80-cd79-11eb-94a3-b4e74b080f93.jpg)|![ball detec](https://user-images.githubusercontent.com/83981828/121951797-04312a80-cd79-11eb-810f-1bc2f8ad1394.jpg)|
 
 
