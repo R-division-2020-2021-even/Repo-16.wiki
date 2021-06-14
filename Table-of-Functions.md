@@ -30,9 +30,9 @@
 |Sub Functions| E1 | E2 | E3 | E4 |
 |-------------|---------------------------------|-------------------------|----------------------------------|----------------------------------------|
 |**Displaying**|Switch| Start/Stop Button | Timer|| 
-||![switch](https://user-images.githubusercontent.com/83981828/121954029-e7e2bd00-cd7b-11eb-8d87-0d5da8bca33e.jpg)|![stsp](https://user-images.githubusercontent.com/83981828/121954796-c930f600-cd7c-11eb-8fc8-5cce23b5590c.jpg)|![timerrrrr](https://user-images.githubusercontent.com/83981828/121948783-4e181180-cd75-11eb-8957-d079b8f207e6.jpg)|
+|||![stsp](https://user-images.githubusercontent.com/83981828/121954796-c930f600-cd7c-11eb-8fc8-5cce23b5590c.jpg)|![timerrrrr](https://user-images.githubusercontent.com/83981828/121948783-4e181180-cd75-11eb-8957-d079b8f207e6.jpg)|
 |**User Input(manual)**| Ball | Ball Holder ||| 
-||![ball1](https://user-images.githubusercontent.com/83981828/121956806-304faa00-cd7f-11eb-9143-8339960b0e17.jpg)| |
+||![ball1](https://user-images.githubusercontent.com/83981828/121956806-304faa00-cd7f-11eb-9143-8339960b0e17.jpg)|![ballhol](https://user-images.githubusercontent.com/83981828/121956789-2cbc2300-cd7f-11eb-9f0e-6e5d3ae9a860.jpg) |
 |**Control Unit**| Launcher | Detector | Net |
 ||![launcher](https://user-images.githubusercontent.com/83981828/121951817-08f5de80-cd79-11eb-94a3-b4e74b080f93.jpg)|![ball detec](https://user-images.githubusercontent.com/83981828/121951797-04312a80-cd79-11eb-810f-1bc2f8ad1394.jpg)|![net](https://user-images.githubusercontent.com/83981828/121952841-650d3280-cd7a-11eb-9f7f-c0f3b1e9a233.jpg)|
 |**Indication**| Blinking-Led | Sound on Score | Score Display|
