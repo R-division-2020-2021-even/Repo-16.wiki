@@ -11,5 +11,9 @@
 |7|Assign the score|
 |8|Display the score|
 |9|Indicate that the process has been completed to the user/player|
+
+## 1.6 Functional tree
+[morphological chart.pdf](https://github.com/R-division-2020-2021-even/Repo-16/files/6650346/morphological.chart.pdf)
+
 ### Problem definition version 1.3:
 Design a manual Shootout Arcade board game machine, which uses electrical source, it should be portable and user-friendly. Machine must not exceed the volume above 27 cubic feet. Throwing the ball must be done in a proper way, the level of throwing the ball must be detected, holding the ball must be done properly. It is an indoor game, which can be played by the person who is above 3 years, it is a kids-friendly game, which includes of throwing a ball which is similar to a Table tennis ball, it is a type of game which can be made in a small budget as well as big budget if required by any mall or gaming centres, if in case of small budget to build this machine the budget should'nt exceed above Rs2000.
