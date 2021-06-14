@@ -28,7 +28,8 @@
                                               Table: Placing equipments to be used
 
 |Sub Functions| E1 | E2 | E3 | E4 |
-| Displaying| 
+|-------------|----|----|----|----|
+|Displaying|
 
 
 
