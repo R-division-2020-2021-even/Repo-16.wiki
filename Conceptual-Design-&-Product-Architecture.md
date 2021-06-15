@@ -1,4 +1,33 @@
-## 2.1 Functional tree
+## 2.1 Establishing Functions
+                        Table: Representing functions according to perspectives
+|Sl.no| _**Functions from User Perspective**_ |_**Function from Designer Perspective**_|
+|------|---------------------------------------------|----------------------------------------------|
+|1| Entertainment| works on electricity/battery
+|2|Getting Prizes| Single player|
+|3|Portable| Take a Ball|
+|4||Keep ball on the launcher|
+|5||Aim towards the marked holes|
+|6||Three holes are present with different score|
+|7||Hole1=100 Hole2=50 Hole3=10|
+|8||Press the button|
+|9||Ball launches|
+|10||Ball drops in any of the holes|
+|11||Assign the score|
+|12||LED blinks on score|
+|13||Beep on scoring|
+|14||Collect the ball|
+|15||Return the ball|
+|16||Display the time |
+|17||End the game after a specific no.of rounds|
+
+
+
+
+
+
+
+
+## 2.2 Functional tree
    It is based on the inputs on Functions.
 ![functional tree](https://user-images.githubusercontent.com/83981828/121938164-17d49500-cd69-11eb-9984-629dfb41b2d7.jpg)|
 
