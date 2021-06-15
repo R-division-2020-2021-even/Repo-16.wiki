@@ -1,16 +1,16 @@
-## 1.6 Functional tree
+## 2.1 Functional tree
    It is based on the inputs on Functions.
 ![functional tree](https://user-images.githubusercontent.com/83981828/121938164-17d49500-cd69-11eb-9984-629dfb41b2d7.jpg)|
 
 
-## 1.7 Sub-systems 
+## 2.3 Sub-systems 
 ### 1.Displaying
 ### 2.User Input
 ### 3.Control Unit
 ### 4.Indication 
 ### 5.Sensor
 
-## 1.8 Morphological Chart
+## 2.4 Morphological Chart
                                               Table: Placing equipments to be used
 
 |Sub Functions| E1 | E2 | E3 | E4 |
