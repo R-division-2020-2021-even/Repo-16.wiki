@@ -1,4 +1,4 @@
-#  2.1 Establishing Functions
+#  2.1 Establishing Identified Functions
                         Table: Representing functions according to perspectives
 |Sl.no| _**Functions from User Perspective**_ |_**Function from Designer Perspective**_|
 |------|---------------------------------------------|----------------------------------------------|
