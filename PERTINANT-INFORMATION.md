@@ -1,0 +1,4 @@
+![lets play a game](https://worshiphousemedia.s3.amazonaws.com/images/main/s/mo/hvk/mo/letsplayagame2.jpg)
+# About the game machine: SHOOTOUT ARCADE BOARD GAME
+### An shootout arcade game is a ball operated entertainment machine typically installed in public businesses places such as restaurants, malls and amusement arcades. Most arcade games are presented as primarily games of skill and include arcade video games, pinball machines, electro-mechanical games. Shootout Arcade board game machine is outdoor as well as indoor game, which can be played by kids and adults too, there is no age restriction to play this game. It is an amusement arcade game which is kids-friendly and portable. The late 1970's through the 1980's was the Golden Age of the Arcade games. This Shootout Arcade board game machine was taken from the website of pinterest app that is www.pinterest.com.
+![Shootout arcade board game](https://i.ytimg.com/vi/kktZEHW4JMk/maxresdefault.jpg)
