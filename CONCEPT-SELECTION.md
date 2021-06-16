@@ -22,4 +22,6 @@
 
 ![design 2](https://github.com/R-division-2020-2021-even/Repo-16/blob/main/WhatsApp%20Image%202021-06-16%20at%2010.34.21%20PM%20(1).jpeg)
 
+![design 3](https://github.com/R-division-2020-2021-even/Repo-16/blob/main/design%203.jpeg)
+
 
