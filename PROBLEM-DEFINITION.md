@@ -49,7 +49,7 @@ Design a manual Shootout Arcade board game machine, which uses electric sources.
                            Table 4:Identified Constraints
 |Sl.No|Constraints|
 |-----|-----------|
-|1|Machine should be less weighed|
+|1|Machine should be of less weight|
 |2|Dimensions 8 cubic feet|
 |3|Machine should take atleast 2 balls per minute|
 |4|Machine should take one ball at a time|
@@ -66,13 +66,15 @@ Design a manual Shootout Arcade board game machine, which uses electrical source
 |Sl.No|Functions|
 |-----|---------|
 |1|Aiming the ball correctly|
-|2|Aiming the ball should be done correctly considering the hole|
-|3|Detect the level of throwing the ball in the hole present|
-|4|Detect that the ball goes exactly in the hole present|
-|5|Hold the ball in hole|
-|6|Sense and assign the score|
-|7|Display the score|
-|8|Indicate that the process has been completed to the user/player|
+|2|Aiming the ball should be done correctly considering the hole or aiming to the hole|
+|3|Detect that the ball goes exactly in the hole present|
+|4|Hold the ball in hole|
+|5|three holes with different score|
+|6|hole1=100 hole2=50 hole3=60|
+|7|Sense and assign the score by sensor|
+|8|Display the score|
+|9|Return the ball near the launcher|
+|10|Indicate that the process has been completed to the user/player|
 
 ## Problem definition version 1.3:
-Design a manual Shootout Arcade board game machine, which uses electrical source, it should be portable and user-friendly. Machine must not exceed the volume above 8 cubic feet. Throwing the ball must be done in a proper way, the level of throwing the ball must be detected, holding the ball must be done properly. It is an indoor game, which can be played by the person who is above 3 years, it is a kids-friendly game, which includes of throwing a ball which is similar to a Table tennis ball, it is a type of game which can be made in a small budget as well as big budget if required by any mall or gaming centres, if in case of small budget to build this machine the budget should'nt exceed above Rs2000.
+Design a manual Shootout Arcade board game machine, which uses electrical source or battery, it should be portable and user-friendly. Machine must not exceed the volume above 8 cubic feet. Throwing the ball must be done in a proper way, the aiming should be done in a proper way, holding the ball must be done properly and the ball must return near the launcher. It is an indoor game, which can be played by the person who is above 3 years, it is a kids-friendly game, which includes of throwing a ball which is similar to a Table tennis ball, it is a type of game which can be made in a small budget as well as big budget if required by any mall or gaming centers, if in case of small budget to build this machine the budget should'nt exceed above Rs2000.
