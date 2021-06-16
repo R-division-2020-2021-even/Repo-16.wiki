@@ -18,6 +18,6 @@
 |Score(-) |  | 10 |  | 22 | 13 |
 |Total |  | 36 |  | -2 | 8 |
 
-
+![design 1](https://github.com/R-division-2020-2021-even/Repo-16/blob/main/WhatsApp%20Image%202021-06-16%20at%2010.34.21%20PM.jpeg)
 
 .
