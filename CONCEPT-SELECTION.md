@@ -1,0 +1,21 @@
+#  Assign weights to the objectives
+|Objectives| Weights|
+|----------|--------|
+|Manual| 9 |
+|Portability| 8 |
+|Size of the ball| 6 |
+|User friendly| 5 |
+|Cost| 6 |
+# Pugh Chart
+|Design Objectives| Weights | Design 1 | Design 2 | Design 3 | Design 4 |
+|-----------------|---------|----------|----------|----------|----------|
+|Manual| 9 | ++ | Datum | + | + |
+|Portability| 8 | ++ | Datum | -- | - |
+|Size of the ball| 6 | + | Datum | - | + |
+|User friendly| 5 | -- | Datum | + | - |
+|Cost| 6 | + | Datum | + | + |
+|Score(+) |  | 46 |  | 20 | 21 |
+|Score(-) |  | 10 |  | 22 | 13 |
+|Total |  | 36 |  | -2 | 8 |
+
+.
