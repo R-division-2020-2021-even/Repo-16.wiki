@@ -1,9 +1,9 @@
 # 1.Problem Definition
-## Need statement:
+##  NEED STATEMENT:
 ### A new shopping mall in Hubballi is interested in having an innovative interactive robotic game in their gaming center. Though the client mentioned the claw machine as an example, they are not very keen on that game machine.
-## Gaming Machine: Shootout Arcade Board Game
+# Gaming Machine: Shootout Arcade Board Game
 
-### 1.1 Question and answer
+##  1.1 QUESTION AND ANSWER
 
 
                                                            Table 1: Question and answer
@@ -18,11 +18,11 @@
 |7|Should the machine be user-friendly?|Yes|Objective|
 |8|What other qualities/features are expected from the machine?|It should have a spring like material to place the ball on it and make it move|Function|
 |9|How much can the machine cost?|Less than Rs2000|Constraint|
-## 1.2 Basic survey and requirements
+## 1.2 BASIC SURVEY AND REQUIREMENTS
                               Table 2:Observation from literature survey
 |Sl.No|Observation from survey|Requirements|
 |-----|-----------------------|------------|
-|1|Weight of the machine|It should be easy in carrying and transportation|
+|1|Weight of the machine|It should be easy in carrying|
 |2|Number of operations to be made|The machine should work properly for atleast 8 to 10 attempts|
 |3|Cost of the machine|Machine should be built with minimum budget|
 |4|Number of balls to be used|Maximum of 5 to 6 balls|
@@ -30,7 +30,7 @@
 |6|The link/app used is|www.pinterest.com|
 
 
-## 1.3 Identifying Client's Objectives
+## 1.3 IDENTIFYING CLIENT'S OBJECTIVES
                                    Table 3:Objectives identified
 |Sl.No|Objectives|
 |-----|----------|
@@ -39,41 +39,40 @@
 |3|The ball used in the game must be similar to a Table tennis ball|
 |4|The machine must be user-friendly|
 
-### Problem definition version 1.1:
+## Problem definition version 1.1:
 Design a manual Shootout Arcade board game machine, which uses electric sources. This game is played manually, each person at a time, the machine is portable and user-friendly. The ball used in the game must be similar to a Table tennis ball. The cost to build this machine should not exceed Rs2000. 
 
 
 
 
-## 1.4 _** Identify Constraints**_
+## 1.4 IDENTIFY CONSTRAINTS
                            Table 4:Identified Constraints
 |Sl.No|Constraints|
 |-----|-----------|
 |1|Machine should be less weighed|
-|2|Dimensions 45 cubic feet|
+|2|Dimensions 8 cubic feet|
 |3|Machine should take atleast 2 balls per minute|
 |4|Machine should take one ball at a time|
 |5|Machine should work for atleast 3 hours continously|
-|6|Machine should be durable for 8 to 10 attempts|
+|6|Machine should aim atleast for 8 to 10 attempts|
 |7|It must be made up of non-toxic material, must be light in weight and affordable|
 |8|Cost of the machine should be within Rs2000|
-### Problem definition version 1.2:
+##  Problem definition version 1.2:
 Design a manual Shootout Arcade board game machine, which uses electrical source, it must be portable and user-friendly, the machine should not exceed the volume above 8 cubic feet, it should receive the ball per minute and one at a time, the machine should work for 3 hours continously, should be durable for taking 8 to 10 attempts each time, must be light in weight, must have non-toxic material used and should be affordable too, the budget of the machine must not exceed above Rs2000.
 
 
-## 1.5 _**Identify Functions**_
+## 1.5 IDENTIFY FUNCTIONS
                            Table 5: Identified functions
 |Sl.No|Functions|
 |-----|---------|
-|1|Throwing the ball|
-|2|Throwing the ball is done clean and correctly|
-|3|Detect the level of throwing the ball|
+|1|Aiming the ball correctly|
+|2|Aiming the ball should be done correctly considering the hole|
+|3|Detect the level of throwing the ball in the hole present|
 |4|Detect that the ball goes exactly in the hole present|
-|5|Hold the ball|
-|6|Sense the ball|
-|7|Assign the score|
-|8|Display the score|
-|9|Indicate that the process has been completed to the user/player|
+|5|Hold the ball in hole|
+|6|Sense and assign the score|
+|7|Display the score|
+|8|Indicate that the process has been completed to the user/player|
 
-### Problem definition version 1.3:
+## Problem definition version 1.3:
 Design a manual Shootout Arcade board game machine, which uses electrical source, it should be portable and user-friendly. Machine must not exceed the volume above 8 cubic feet. Throwing the ball must be done in a proper way, the level of throwing the ball must be detected, holding the ball must be done properly. It is an indoor game, which can be played by the person who is above 3 years, it is a kids-friendly game, which includes of throwing a ball which is similar to a Table tennis ball, it is a type of game which can be made in a small budget as well as big budget if required by any mall or gaming centres, if in case of small budget to build this machine the budget should'nt exceed above Rs2000.
