@@ -12,7 +12,7 @@
 |1|Should the machine be automatic/manual?|The machine should be manual|Objective|
 |2|The machine should be fixed/portable?|The machine must be portable|Objective|
 |3|What should be the weight of the machine?|Less than 2kgs|Constraint|
-|4|What should be the size of the machine?|Dimensions less than:3ftX3ftX3ft|Constraint|
+|4|What should be the size of the machine?|Dimensions less than:2ftX2ftX2ft|Constraint|
 |5|How many balls should be thrown per minute?|Two balls must be thrown per minute|Constraint|
 |6|What should be the size of the ball used?|Similar to a Table tennis ball|Objective|
 |7|Should the machine be user-friendly?|Yes|Objective|
@@ -58,7 +58,7 @@ Design a manual Shootout Arcade board game machine, which uses electric sources.
 |7|It must be made up of non-toxic material, must be light in weight and affordable|
 |8|Cost of the machine should be within Rs2000|
 ### Problem definition version 1.2:
-Design a manual Shootout Arcade board game machine, which uses electrical source, it must be portable and user-friendly, the machine should not exceed the volume above 27 cubic feet, it should receive the ball per minute and one at a time, the machine should work for 3 hours continously, should be durable for taking 8 to 10 attempts each time, must be light in weight, must have non-toxic material used and should be affordable too, the budget of the machine must not exceed above Rs2000.
+Design a manual Shootout Arcade board game machine, which uses electrical source, it must be portable and user-friendly, the machine should not exceed the volume above 8 cubic feet, it should receive the ball per minute and one at a time, the machine should work for 3 hours continously, should be durable for taking 8 to 10 attempts each time, must be light in weight, must have non-toxic material used and should be affordable too, the budget of the machine must not exceed above Rs2000.
 
 
 ## 1.5 _**Identify Functions**_
@@ -76,4 +76,4 @@ Design a manual Shootout Arcade board game machine, which uses electrical source
 |9|Indicate that the process has been completed to the user/player|
 
 ### Problem definition version 1.3:
-Design a manual Shootout Arcade board game machine, which uses electrical source, it should be portable and user-friendly. Machine must not exceed the volume above 27 cubic feet. Throwing the ball must be done in a proper way, the level of throwing the ball must be detected, holding the ball must be done properly. It is an indoor game, which can be played by the person who is above 3 years, it is a kids-friendly game, which includes of throwing a ball which is similar to a Table tennis ball, it is a type of game which can be made in a small budget as well as big budget if required by any mall or gaming centres, if in case of small budget to build this machine the budget should'nt exceed above Rs2000.
+Design a manual Shootout Arcade board game machine, which uses electrical source, it should be portable and user-friendly. Machine must not exceed the volume above 8 cubic feet. Throwing the ball must be done in a proper way, the level of throwing the ball must be detected, holding the ball must be done properly. It is an indoor game, which can be played by the person who is above 3 years, it is a kids-friendly game, which includes of throwing a ball which is similar to a Table tennis ball, it is a type of game which can be made in a small budget as well as big budget if required by any mall or gaming centres, if in case of small budget to build this machine the budget should'nt exceed above Rs2000.
