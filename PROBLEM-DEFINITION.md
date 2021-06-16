@@ -51,10 +51,10 @@ Design a manual Shootout Arcade board game machine, which uses electric sources.
 |-----|-----------|
 |1|Machine should be of less weight|
 |2|Dimensions 8 cubic feet|
-|3|Machine should take atleast 2 balls per minute|
-|4|Machine should take one ball at a time|
-|5|Machine should work for atleast 3 hours continously|
-|6|Machine should aim atleast for 8 to 10 attempts|
+|3|Machine will have three different number of scores |
+|4|Machine should take one ball at a time on launcher|
+|5|Machine should work for atleast 8 to 10 hours continously|
+|6|Machine will have 3 to 4 balls which will again return near launcher|
 |7|It must be made up of non-toxic material, must be light in weight and affordable|
 |8|Cost of the machine should be within Rs2000|
 ##  Problem definition version 1.2:
@@ -71,10 +71,11 @@ Design a manual Shootout Arcade board game machine, which uses electrical source
 |4|Hold the ball in hole|
 |5|three holes with different score|
 |6|hole1=100 hole2=50 hole3=60|
-|7|Sense and assign the score by sensor|
-|8|Display the score|
-|9|Return the ball near the launcher|
-|10|Indicate that the process has been completed to the user/player|
+|7|Sensing the ball and assigning the score by sensor|
+|8|beep on scoring by the buzzer|
+|9|Display the score|
+|10|Return the ball near the launcher|
+|11|Indicate that the process has been completed to the user/player|
 
 ## Problem definition version 1.3:
 Design a manual Shootout Arcade board game machine, which uses electrical source or battery, it should be portable and user-friendly. Machine must not exceed the volume above 8 cubic feet. Throwing the ball must be done in a proper way, the aiming should be done in a proper way, holding the ball must be done properly and the ball must return near the launcher. It is an indoor game, which can be played by the person who is above 3 years, it is a kids-friendly game, which includes of throwing a ball which is similar to a Table tennis ball, it is a type of game which can be made in a small budget as well as big budget if required by any mall or gaming centers, if in case of small budget to build this machine the budget should'nt exceed above Rs2000.
