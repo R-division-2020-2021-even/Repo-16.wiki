@@ -1,8 +1,8 @@
 ##  BILL OF MATERIALS
-|slno| Part name| Materials |Quantity| Price(in Rupees)|specification|
+|SI no| Part name| Materials |Quantity| Price(in Rupees)|specification|
 |----|----|-----|------|---|----|
 |1|Body of System| Cardboard|5|50|for external part of system|
-|2|Launcher spring |Steel|1|50|working of spring mechanism|
+|2| spring |Steel|1|50|working of spring mechanism|
 |3|Ball|Plastic|5|100|used for scoring|
 |4|PIR Sensor|-|3|240|detection of the ball landed in the holes|
 |5|Arduino Board|-|2|800|used for sensors and buzzer activation|
