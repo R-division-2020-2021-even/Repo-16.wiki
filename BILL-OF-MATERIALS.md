@@ -3,7 +3,7 @@
 |----|----|-----|------|---|----|
 |1|Body of System| Cardboard|5|200|for external part of system(14mm*10mm)|
 |2| spring |Steel|1|50|working of spring mechanism|
-|3|Ball|Plastic|5|100|used for scoring(3mm)|
+|3|Ball|Plastic|5|100|used for scoring(3mm=size of ball)|
 |4|PIR Sensor|-|3|240|detection of the ball landed in the holes(each hole=4mm)|
 |5|Arduino Board|-|2|800|used for sensors and buzzer activation|
 |6|LEDs|-|1|20|used for indication|
