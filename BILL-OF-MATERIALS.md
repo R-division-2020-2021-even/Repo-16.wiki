@@ -9,7 +9,7 @@
 |6|LEDs|-|1|20|used for indication|
 |7|Piezo Buzzer|-|1|100|beeps on scoring|
 |8|Wires|Copper|-|200|for connections|
-|9|LED screen|-|2|400|for display of score|
+|9|LED screen|-|1|400|for display of score|
 |10|Timer|-|1|100|for recording of time|
 |11|Breadboards|-|2|100|
 |12|Glue Gun|-|1|300|for Fabrication process|
